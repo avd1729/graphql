@@ -1,0 +1,9 @@
+type Query {
+    books: [Book] # list of books
+}
+
+type Book {
+    id: ID
+    name: String
+    pageCount: Int
+}
